@@ -17,8 +17,7 @@
 ---
 
 ## 📌 Interests
-- **Mathematics:** 정수론 (Number Theory)
-- **Computer Science:** 알고리즘, OS, AI (ML / DL) 
+- **Computer Science:** Algorithm, OS, DBMS, Cryptography
 
 ---
 
@@ -33,13 +32,23 @@
 ## 🚀 Timeline & Projects
 
 ### 2026
-- 구름톤 아레나 2026 4등 (4/347)
-- KUPC 26 (건국대학교) 3등상
-- KGUPC 2026 Advanced(경기대학교) 장려상
-- **대한민국 공군 CERT** (2024.09.09 ~ 2026.06.08)
-- **[운영체제 만들기 프로젝트](https://github.com/s6xybr8in/OS_250622)**
-  - Docker 기반 환경에서 GCC, NASM을 이용한 32-bit x86 OS 커널 개발
+**경력 및 활동**
+- **건국대학교 정보운영팀** (2026.09 ~ 현재)
+  - 통합 인증/인가 시스템 **CILS** 개발 (Spring Boot, PostgreSQL, Redis)
+- **대한민국 공군 CERT** (2024.09 ~ 2026.06)
+  - 군 전산망 보안 관제 및 침해 사고 대응·네트워크 운영
+- **AlKon** (건국대학교 알고리즘 동아리) 2학기 고급 알고리즘 스터디장 (2026.09 ~ 2026.11)
 
+**프로젝트**
+- **[OS_250622](https://github.com/s6xybr8in/OS_250622)** — 32-bit x86 OS 커널 개발 (C, C++, NASM)
+  - Multiboot 부트로더, GDT/IDT, PIC/PIT, IRQ 핸들러, UART, 페이징 구현
+
+**수상 및 대회**
+- **구름톤 아레나 2026** 4위 (4 / 347)
+- **KUPC 2026** (건국대학교) 3등상
+- **KGUPC 2026 Advanced** (경기대학교) 장려상
+- **[BackdoorCTF 2026](https://ctftime.org/event/3472)** 357위 (357 / 975, Team Those Guys)
+- 
 ### 2024
 - **[SW 심화 프로젝트 (Turtle bots 제어)](https://github.com/KU-DEEP-SWPROJECT)**
   - CA* Algorithm을 활용한 Turtle bots 제어 및 주행 실험
