@@ -11,9 +11,9 @@
 </div>
 
 ## 🏫 About Me
+[![Solved.ac Profile](http://mazassumnida.wtf/api/generate_badge?boj=s6xybr8in)](https://solved.ac/s6xybr8in)  
 - **건국대학교** 컴퓨터공학부 23학번
-- 기록용 블로그: [s6xybr8in.github.io](https://s6xybr8in.github.io)
-[![Solved.ac Profile](http://mazassumnida.wtf/api/generate_badge?boj=s6xybr8in)](https://solved.ac/s6xybr8in)
+- 기록용 블로그: [s6xybr8in.github.io](https://s6xybr8in.github.io)  
 
 
 ---
